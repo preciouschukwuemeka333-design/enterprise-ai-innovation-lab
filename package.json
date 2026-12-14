@@ -1,10 +1,10 @@
 {
   "name": "enterprise-ai-innovation-lab",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "scripts": {
     "start": "node server.js",
-    "test": "node test.js && node http-test.js"
+    "test": "node test.js && node release03-test.js && node http-test.js"
   },
   "engines": {
     "node": ">=22"
