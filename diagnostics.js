@@ -1,0 +1,2 @@
+async function runModelProbe(explain,runAgent,CATALOG,evaluate){const s=CATALOG[0];const result=await explain(runAgent(s,'Build a complete business pilot plan',[s.a,s.b,s.c,s.fee],evaluate));return {status:result.modelStatus,sourceCount:result.sources.length,quoteValidated:typeof result.modelEvidence?.quote==='string',externalAction:false}}
+module.exports={runModelProbe};
