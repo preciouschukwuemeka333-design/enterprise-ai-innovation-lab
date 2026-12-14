@@ -1,4 +1,4 @@
-# Enterprise AI Innovation Lab — Release 05
+# Enterprise AI Innovation Lab — Release 06
 
 20 synthetic business scenarios. Original UI retained with an added agent lab. Run `npm test` and `npm start`; open http://localhost:3000. A trained multinomial Naive Bayes classifier routes synthetic goals. Lexical retrieval returns scoped policy documents; tools calculate ROI, read policy or prepare a review checklist. No external actions. Optional Groq LLM adapter: set GROQ_API_KEY and GROQ_MODEL securely on the server. No credentials required for the base demo. LLM output is advisory; inference is unverified until configured and tested. Synthetic data only; no production or compliance claim.
 
@@ -16,3 +16,6 @@ Live model startup probe uses one configured budget attempt per process startup;
 
 ## Release 05
 Executive sensitivity brief and sourced market benchmarks. World Bank connector retries a second fixed endpoint, validates aggregate and indicator, blocks untrusted redirects, caches failures, and returns a dated 2025 2.9% published snapshot when live retrieval fails. Source checked 2026-12-14: https://data.worldbank.org/country/world. Snapshot is NOT live API success. Two startup LLM evaluations use at most two existing per-process budget attempts. Benchmark measures deterministic code only; not network latency, concurrency or load capacity. See LAUNCH.md. Full penetration test, customer validation, browser acceptance and learner assessment remain open.
+
+## Release 06
+Added official Data360 fallback endpoint, bounded model-selected follow-up review, byte-based body limits, bounded rate tracking and local HTTP concurrency evaluation. See LEARN.md for beginner reproduction and scope limitations. No paid resources added. Release 05 retained in Git history. Live external data and model selection require runtime evidence; no production or customer certification.
